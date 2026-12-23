@@ -1,0 +1,4 @@
+module ClaudeDiveFast {
+  header "fast.h"
+  export *
+}
