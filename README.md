@@ -85,3 +85,7 @@ build/dive-check              # offline: parser, safety rules, routing
 build/dive-check --live auto  # real Claude on a pretend desktop (uses a little of your plan)
 build/dive-check --hard 1920 auto  # a harder task: tiny text and an error to work around
 ```
+
+## License
+
+[MIT](LICENSE)
